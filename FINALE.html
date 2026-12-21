@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Credo Surveying</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #263238;
+      background: #f5f1eb;
+    }
+
+    header {
+      min-height: 230px;
+      padding: 48px 24px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: white;
+      background:
+        linear-gradient(rgb(139 63 24 / 75%), rgb(197 104 38 / 75%)),
+        url("images/1.jpg") center 35% / cover;
+    }
+
+    header h1 {
+      max-width: 800px;
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.2;
+    }
+
+    header p {
+      margin: 16px 0 0;
+      font-size: 1.1rem;
+    }
+
+    main {
+      width: min(1000px, 90%);
+      margin: 40px auto;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      overflow: hidden;
+      background: white;
+      border-top: 5px solid #c56826;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgb(38 50 56 / 10%);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      display: block;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 28px;
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      color: #8b3f18;
+      font-size: 1.35rem;
+    }
+
+    .card p {
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 650px) {
+      main {
+        grid-template-columns: 1fr;
+        margin: 24px auto;
+      }
+
+      .card-content {
+        padding: 22px;
+      }
+
+      .card img {
+        height: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Always Transact with a Licensed Geodetic Engineer</h1>
+      <p>Trusted surveying services by Credo Surveying</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <img src="photo 1.jpg" alt="Credo Surveying georun participant">
+      <div class="card-content">
+        <h2><a href="legal-requirement.html">Legal Requirement</a></h2>
+        <p>Geodetic engineers are required to sign and seal their plans, which are essential for land titling, subdivisions, and permits. Without their work, transactions involving real property cannot proceed legally.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <img src="photo 4.jpg" alt="Credo Surveying georun banner">
+      <div class="card-content">
+        <h2><a href="accurate-land-mapping.html">Accurate Land Mapping</a></h2>
+        <p>Geodetic engineers ensure that land is accurately measured and mapped, which is crucial for property rights and public infrastructure projects.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <img src="photo 3.jpg" alt="Participant holding a georun medal">
+      <div class="card-content">
+        <h2><a href="ethical-standards.html">Ethical Standards</a></h2>
+        <p>The profession is governed by a Code of Ethics, ensuring that geodetic engineers maintain professional integrity and uphold the credibility of Philippine land records.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <img src="photo 2.jpg" alt="Licensed geodetic engineering event participant">
+      <div class="card-content">
+        <h2><a href="professional-licensing.html">Professional Licensing</a></h2>
+        <p>Only licensed geodetic engineers can perform geodetic survey work and prepare or certify certain plans and technical descriptions, ensuring that the work is done according to professional standards.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
